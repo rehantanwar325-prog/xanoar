@@ -19,7 +19,11 @@ const contactInfo = [
     {
         icon: MapPin,
         title: 'Visit Us',
-        details: ['Ahmedabad, Gujarat, India', 'Pin Code: 380015'],
+        details: [
+            'G-25, Ground Floor, Capital Business Centre',
+            'Below Baroda Heart Hospital, Panchbatti',
+            'Bharuch, Gujarat 392001, India',
+        ],
         color: 'violet',
     },
     {
@@ -127,7 +131,7 @@ export default function Contact() {
                                 <div className="relative flex-1 min-h-[400px] bg-primary-50 dark:bg-dark-950 transition-colors duration-500 grayscale dark:invert opacity-80 hover:opacity-100 hover:grayscale-0 hover:invert-0 transition-all duration-700">
                                     <iframe
                                         title="Xanoark Healthcare Location"
-                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d235013.70717961384!2d72.43965535!3d23.020473600000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e848aba5bd449%3A0x4fcedd11614f6516!2sAhmedabad%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1679901234567!5m2!1sen!2sin"
+                                        src="https://maps.google.com/maps?q=Capital+Business+Centre,+Panchbatti,+Bharuch,+Gujarat+392001,+India&t=&z=16&ie=UTF8&iwloc=&output=embed"
                                         className="w-full h-full absolute inset-0"
                                         style={{ border: 0 }}
                                         allowFullScreen
@@ -146,8 +150,12 @@ export default function Contact() {
                                             </div>
                                             <div>
                                                 <p className="text-sm font-bold text-white mb-1">Visit Us</p>
-                                                <p className="text-sm text-dark-400">Ahmedabad, Gujarat, India</p>
-                                                <p className="text-xs text-dark-500 mt-1 uppercase tracking-widest">Pin: 380015</p>
+                                                <p className="text-sm text-dark-400 leading-relaxed">
+                                                    G-25, Ground Floor, Capital Business Centre,<br />
+                                                    Below Baroda Heart Hospital, Panchbatti,<br />
+                                                    Bharuch, Gujarat, India
+                                                </p>
+                                                <p className="text-xs text-dark-500 mt-1 uppercase tracking-widest">Pin: 392001</p>
                                             </div>
                                         </div>
                                         <div className="flex items-start gap-4 group">
@@ -187,7 +195,7 @@ export default function Contact() {
                             },
                             {
                                 q: 'Do you offer services across India?',
-                                a: 'Yes! Xanoark Healthcare Pvt. Ltd. is registered under ROC Ahmedabad and serves healthcare institutions across India, with our headquarters in Ahmedabad, Gujarat.'
+                                a: 'Yes! Xanoark Healthcare Pvt. Ltd. is registered under ROC Ahmedabad and serves healthcare institutions across India, with our registered office in Bharuch, Gujarat.'
                             },
                         ].map((faq, idx) => (
                             <details

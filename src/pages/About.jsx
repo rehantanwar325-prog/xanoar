@@ -48,7 +48,7 @@ export default function About() {
                                 <span className="block text-primary-200 dark:text-primary-400">World Together</span>
                             </h1>
                             <p className="text-lg text-white/70 dark:text-dark-300 leading-relaxed max-w-xl translate-z-20">
-                                Since May 2021, Xanoark Healthcare Pvt. Ltd. has been delivering innovative healthcare solutions from Ahmedabad, Gujarat — empowering providers, supporting institutions, and improving patient outcomes across India.
+                                Since May 2021, Xanoark Healthcare Pvt. Ltd. has been delivering innovative healthcare solutions from Bharuch, Gujarat — empowering providers, supporting institutions, and improving patient outcomes across India.
                             </p>
                         </div>
                     </Tilt3D>

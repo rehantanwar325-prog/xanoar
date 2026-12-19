@@ -96,7 +96,9 @@ export default function Footer() {
                         <ul className="space-y-4">
                             <li className="flex items-start gap-3">
                                 <MapPin className="w-5 h-5 text-primary-500 dark:text-primary-400 mt-0.5 flex-shrink-0" />
-                                <span className="text-dark-500 dark:text-dark-400 text-sm">Ahmedabad, Gujarat, India 380015</span>
+                                <span className="text-dark-500 dark:text-dark-400 text-sm leading-relaxed">
+                                    G-25, Ground Floor, Capital Business Centre, Below Baroda Heart Hospital, Panchbatti, Bharuch, Gujarat 392001, India
+                                </span>
                             </li>
                             <li className="flex items-center gap-3">
                                 <Phone className="w-5 h-5 text-primary-500 dark:text-primary-400 flex-shrink-0" />
