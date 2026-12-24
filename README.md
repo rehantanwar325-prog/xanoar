@@ -2,7 +2,7 @@
 
 Marketing website for **Xanoark Healthcare**, presenting the company's healthcare technology offering with a modern, animated, mobile-first interface.
 
-- Live: https://xanoar.vercel.app
+- Live: https://xanoarkhealthcare.com
 
 ## Tech stack
 
